@@ -1,0 +1,14 @@
+[package]
+name        = "million-id"
+version     = "0.1.0"
+edition     = "2021"
+description = "Identifies duplicate IDs from a binary stream using a dual-bitset algorithm."
+
+# Zero external dependencies — only the Rust standard library is used.
+[dependencies]
+
+[profile.release]
+opt-level     = 3 # maximum speed optimisation
+strip         = true # remove debug symbols to shrink binary
+lto           = true # link-time optimisation across compilation units
+codegen-units = 1 # single code-generation unit maximises inlining opportunities

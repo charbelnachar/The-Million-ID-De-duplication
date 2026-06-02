@@ -1,0 +1,8 @@
+# Claude
+.claude/
+
+# Rust build artifacts
+target/
+
+# Binary data
+ids.bin
